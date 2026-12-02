@@ -8,7 +8,7 @@ export default defineGkdApp({
       name: 'agreement',
       activityIds: ['cn.kuwo.player.activities.EntryActivity'],
       rules: {
-        matches: ['[id="android:id/tv_ok"]'],
+        matches: ['[id="cn.kuwo.player:id/tv_ok"]'],
       },
     },
     {
@@ -16,7 +16,7 @@ export default defineGkdApp({
       name: 'login',
       activityIds: ['cn.kuwo.player.activities.MainActivity'],
       rules: {
-        matches: ['[id="android:id/iv_close"]'],
+        matches: ['[id="cn.kuwo.player:id/iv_close"]'],
       },
     },
     {
@@ -24,7 +24,15 @@ export default defineGkdApp({
       name: 'ad',
       activityIds: ['cn.kuwo.player.activities.MainActivity'],
       rules: {
-        matches: ['[id="android:id/iv_business_personal_dia_close"]'],
+        matches: ['[id="cn.kuwo.player:id/iv_business_personal_dia_close"]'],
+      },
+    },
+    {
+      key: 3,
+      name: 'ad2',
+      activityIds: ['cn.kuwo.player.activities.EntryActivity'],
+      rules: {
+        matches: ['[id="cn.kuwo.player:id/qq_skip_button"]'],
       },
     },
   ],

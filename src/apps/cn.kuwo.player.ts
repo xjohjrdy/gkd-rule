@@ -27,6 +27,5 @@ export default defineGkdApp({
         matches: ['[id="android:id/iv_business_personal_dia_close"]'],
       },
     },
-    
   ],
 });

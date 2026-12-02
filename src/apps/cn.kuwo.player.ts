@@ -35,5 +35,21 @@ export default defineGkdApp({
         matches: ['[id="cn.kuwo.player:id/qq_skip_button"]'],
       },
     },
+    {
+      key: 5,
+      name: 'cancel button',
+      activityIds: ['cn.kuwo.player.activities.MainActivity'],
+      rules: {
+        matches: ['[vid="cancel"]'],
+      },
+    },
+    {
+      key: 6,
+      name: 'pay',
+      activityIds: ['cn.kuwo.player.activities.MainActivity'],
+      rules: {
+        matches: ['@ViewGroup <2 ViewGroup < ViewGroup < FrameLayout < [vid="content"] < RelativeLayout < [vid="fl_container"]'],
+      },
+    },
   ],
 });

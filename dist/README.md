@@ -1,13 +1,13 @@
 # 订阅
 
-v13
+v14
 
 |||
 | - |:-:|
 |类别|0|
 |全局规则|0|
 |应用|12|
-|应用规则|13|
+|应用规则|15|
 
 ## 规则类别
 
@@ -25,7 +25,7 @@ v13
 | - |:-:|-|
 |Alook|1|<li>允许|
 |GKD|0||
-|kuwo|4|<li>agreement<li>login<li>ad<li>ad2|
+|kuwo|6|<li>agreement<li>login<li>ad<li>ad2<li>cancel button<li>pay|
 |QQ|0||
 |高德地图|1|<li>启动广告|
 |浏览器|1|<li>浏览器跳转弹窗|

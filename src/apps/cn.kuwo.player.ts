@@ -48,7 +48,9 @@ export default defineGkdApp({
       name: 'pay',
       activityIds: ['cn.kuwo.player.activities.MainActivity'],
       rules: {
-        matches: ['@ViewGroup <2 ViewGroup < ViewGroup < FrameLayout < [vid="content"] < RelativeLayout < [vid="fl_container"]'],
+        matches: [
+          '@ViewGroup <2 ViewGroup < ViewGroup < FrameLayout < [vid="content"] < RelativeLayout < [vid="fl_container"]',
+        ],
       },
     },
   ],
